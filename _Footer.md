@@ -4,14 +4,4 @@ Wikipedia® es una marca registrada de la Fundación Wikimedia, Inc., una organi
 
 
 ***
-_Normativa de privacidad_
-
-_Acerca de Wikipedia_
-
-_Limitación de responsabilidad_
-
-_Desarrolladores_
-
-_Declaración de cookies_
-
-_Versión para móviles_
+_Normativa de privacidad_ / _Acerca de Wikipedia_ / _Limitación de responsabilidad_ / _Desarrolladores_ / _Declaración de cookies_ / _Versión para móviles_
